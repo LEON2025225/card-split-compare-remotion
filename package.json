@@ -1,0 +1,21 @@
+{
+  "name": "card-split-compare-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion motion graphics: single card splitting into two contrasting classification cards (一张卡拆成两类｜分类对比动效)",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion render CardSplitCompare out/card-split-compare.mp4",
+    "still": "remotion still CardSplitCompare"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}
